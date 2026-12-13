@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 400" width="1200" height="706" role="img" aria-label="Tecniquês para o RH — mostre a entrega antes do código">
+<rect width="680" height="400" fill="#f5f0e8"/>
+<rect x="18" y="18" width="644" height="364" fill="none" stroke="#d9d0c2" stroke-width="1"/>
+<text x="44" y="62" font-family="JetBrains Mono, monospace" font-size="12" fill="#b85c00" text-anchor="start" letter-spacing="3.2">CARREIRA · MERCADO DE TRABALHO</text>
+<text x="44" y="126" font-family="Playfair Display, Georgia, serif" font-size="46" fill="#1a1714" text-anchor="start" >Tecniquês</text>
+<text x="44" y="178" font-family="Playfair Display, Georgia, serif" font-size="46" fill="#2d6a4f" text-anchor="start" font-style="italic">para o RH</text>
+<rect x="44" y="200" width="58" height="3" fill="#b85c00"/><rect x="106" y="200" width="24" height="3" fill="#2d6a4f"/>
+<text x="44" y="238" font-family="Source Serif 4, Georgia, serif" font-size="18" fill="#5a534a" text-anchor="start" >Quem faz a primeira peneira</text>
+<text x="44" y="262" font-family="Source Serif 4, Georgia, serif" font-size="18" fill="#5a534a" text-anchor="start" >não lê código. Lê entrega.</text>
+<text x="44" y="320" font-family="JetBrains Mono, monospace" font-size="11" fill="#8a8078" text-anchor="start" >CQRS · K8s · Django · Redis -&gt; ???</text>
+<text x="44" y="340" font-family="JetBrains Mono, monospace" font-size="11" fill="#2d6a4f" text-anchor="start" >tela de 6s -&gt; 1s -&gt; próxima etapa</text>
+<line x1="372" y1="330" x2="640" y2="330" stroke="#e2dbd0" stroke-width="1"/>
+<path d="M406.4 330 L408.9 215.9 a21.1 21.1 0 0 1 42.2 0 L453.6 330 Z" fill="#faf9f6" stroke="#1a1714" stroke-width="1.6" stroke-linejoin="round"/>
+<circle cx="430" cy="193.6" r="18.6" fill="#faf9f6" stroke="#1a1714" stroke-width="1.6"/>
+<path d="M413.3 187.4 q6.2 -13.6 16.7 -13.6 q10.5 0 16.7 13.6" fill="none" stroke="#1a1714" stroke-width="1.6"/>
+<circle cx="423.8" cy="192.4" r="1.6" fill="#1a1714"/>
+<circle cx="436.2" cy="192.4" r="1.6" fill="#1a1714"/>
+<path d="M423.8 201.0 q6.2 4.3 12.4 0" fill="none" stroke="#1a1714" stroke-width="1.6" stroke-linecap="round"/>
+<path d="M561.4 330 L563.9 215.9 a21.1 21.1 0 0 1 42.2 0 L608.6 330 Z" fill="#e8f5ee" stroke="#2d6a4f" stroke-width="1.6" stroke-linejoin="round"/>
+<circle cx="585" cy="193.6" r="18.6" fill="#faf9f6" stroke="#2d6a4f" stroke-width="1.6"/>
+<path d="M568.3 187.4 q6.2 -13.6 16.7 -13.6 q10.5 0 16.7 13.6" fill="none" stroke="#2d6a4f" stroke-width="1.6"/>
+<path d="M575.8 188.4 l6 0 M588.2 185.4 l6 3" stroke="#2d6a4f" stroke-width="1.4" stroke-linecap="round"/>
+<circle cx="578.8" cy="193.4" r="1.6" fill="#2d6a4f"/>
+<circle cx="591.2" cy="193.4" r="1.6" fill="#2d6a4f"/>
+<path d="M579.4 202.29999999999998 q2.8 -2.5 5.6 0 q2.8 2.5 5.6 0" fill="none" stroke="#2d6a4f" stroke-width="1.5" stroke-linecap="round"/>
+<rect x="372" y="72" width="184" height="96" rx="14" fill="#faf9f6" stroke="#1a1714" stroke-width="1.4"/><path d="M416 167 L425 172 L434 167" fill="#faf9f6" stroke="#1a1714" stroke-width="1.4" stroke-linejoin="round"/><line x1="417" y1="168" x2="433" y2="168" stroke="#faf9f6" stroke-width="2.4"/>
+<rect x="386" y="83" width="41" height="19" rx="9.5" fill="#fbeedd" stroke="#b85c00" stroke-width="0.8"/><text x="407" y="97" font-family="JetBrains Mono, monospace" font-size="11" fill="#b85c00" text-anchor="middle" >CQRS</text>
+<rect x="440" y="83" width="34" height="19" rx="9.5" fill="#fbeedd" stroke="#b85c00" stroke-width="0.8"/><text x="457" y="97" font-family="JetBrains Mono, monospace" font-size="11" fill="#b85c00" text-anchor="middle" >K8s</text>
+<rect x="484" y="83" width="56" height="19" rx="9.5" fill="#fbeedd" stroke="#b85c00" stroke-width="0.8"/><text x="512" y="97" font-family="JetBrains Mono, monospace" font-size="11" fill="#b85c00" text-anchor="middle" >Django</text>
+<rect x="386" y="111" width="48" height="19" rx="9.5" fill="#fbeedd" stroke="#b85c00" stroke-width="0.8"/><text x="410" y="125" font-family="JetBrains Mono, monospace" font-size="11" fill="#b85c00" text-anchor="middle" >Redis</text>
+<rect x="440" y="111" width="41" height="19" rx="9.5" fill="#fbeedd" stroke="#b85c00" stroke-width="0.8"/><text x="461" y="125" font-family="JetBrains Mono, monospace" font-size="11" fill="#b85c00" text-anchor="middle" >gRPC</text>
+<rect x="488" y="111" width="56" height="19" rx="9.5" fill="#fbeedd" stroke="#b85c00" stroke-width="0.8"/><text x="516" y="125" font-family="JetBrains Mono, monospace" font-size="11" fill="#b85c00" text-anchor="middle" >Celery</text>
+<rect x="386" y="139" width="63" height="19" rx="9.5" fill="#fbeedd" stroke="#b85c00" stroke-width="0.8"/><text x="418" y="153" font-family="JetBrains Mono, monospace" font-size="11" fill="#b85c00" text-anchor="middle" >MediatR</text>
+<rect x="458" y="139" width="56" height="19" rx="9.5" fill="#fbeedd" stroke="#b85c00" stroke-width="0.8"/><text x="486" y="153" font-family="JetBrains Mono, monospace" font-size="11" fill="#b85c00" text-anchor="middle" >Docker</text>
+<text x="606" y="160" font-family="Playfair Display, Georgia, serif" font-size="34" fill="#2d6a4f" text-anchor="middle" >?</text>
+<text x="628" y="140" font-family="Playfair Display, Georgia, serif" font-size="22" fill="#2d6a4f" text-anchor="middle" >?</text>
+<text x="574" y="136" font-family="Playfair Display, Georgia, serif" font-size="18" fill="#2d6a4f" text-anchor="middle" >?</text>
+
+</svg>

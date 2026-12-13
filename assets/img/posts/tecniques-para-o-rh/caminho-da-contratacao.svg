@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 560" width="860" height="560" role="img" aria-label="Ilustração: o caminho de uma candidatura júnior em cinco paradas — montanha de currículos, ATS ou estagiário, análise do RH, screening com o RH e etapa técnica — mostrando que só a última é feita por alguém que lê código">
+<rect x="0" y="0" width="860" height="560" fill="#f5f0e8"/>
+<rect x="16" y="16" width="828" height="528" fill="none" stroke="#e2dbd0" stroke-width="1"/>
+<text x="48" y="60" font-family="JetBrains Mono, monospace" font-size="11" fill="#b85c00" text-anchor="start" letter-spacing="2.2">QUEM TE AVALIA EM CADA PARADA</text>
+<text x="48" y="102" font-family="Playfair Display, Georgia, serif" font-size="27" fill="#1a1714" text-anchor="start" >Quatro peneiras antes de alguém ler código</text>
+<text x="48" y="130" font-family="Source Serif 4, Georgia, serif" font-size="15" fill="#5a534a" text-anchor="start" >E nenhuma das quatro é feita por um desenvolvedor.</text>
+<line x1="48" y1="152" x2="812" y2="152" stroke="#e2dbd0" stroke-width="1"/>
+<path d="M60 352 L800 352" stroke="#efe3c4" stroke-width="14" stroke-linecap="round"/>
+<path d="M60 352 L800 352" stroke="#faf9f6" stroke-width="1.5" stroke-dasharray="7 7"/>
+<circle cx="112" cy="352" r="6" fill="#faf9f6" stroke="#1a1714" stroke-width="1.4"/>
+<circle cx="262" cy="352" r="6" fill="#faf9f6" stroke="#1a1714" stroke-width="1.4"/>
+<circle cx="412" cy="352" r="6" fill="#faf9f6" stroke="#1a1714" stroke-width="1.4"/>
+<circle cx="568" cy="352" r="6" fill="#faf9f6" stroke="#1a1714" stroke-width="1.4"/>
+<circle cx="740" cy="352" r="6" fill="#faf9f6" stroke="#1a1714" stroke-width="1.4"/>
+<g transform="rotate(-6 85.0 313.0)"><rect x="72" y="296" width="26" height="34" rx="2" fill="#faf9f6" stroke="#5a534a" stroke-width="1.2"/><line x1="77" y1="304" x2="92" y2="304" stroke="#c9bfae" stroke-width="1.2"/><line x1="77" y1="311" x2="87" y2="311" stroke="#c9bfae" stroke-width="1.2"/><line x1="77" y1="318" x2="92" y2="318" stroke="#c9bfae" stroke-width="1.2"/></g>
+<g transform="rotate(5 113.0 315.0)"><rect x="100" y="298" width="26" height="34" rx="2" fill="#faf9f6" stroke="#5a534a" stroke-width="1.2"/><line x1="105" y1="306" x2="120" y2="306" stroke="#c9bfae" stroke-width="1.2"/><line x1="105" y1="313" x2="115" y2="313" stroke="#c9bfae" stroke-width="1.2"/><line x1="105" y1="320" x2="120" y2="320" stroke="#c9bfae" stroke-width="1.2"/></g>
+<g transform="rotate(-4 141.0 313.0)"><rect x="128" y="296" width="26" height="34" rx="2" fill="#faf9f6" stroke="#5a534a" stroke-width="1.2"/><line x1="133" y1="304" x2="148" y2="304" stroke="#c9bfae" stroke-width="1.2"/><line x1="133" y1="311" x2="143" y2="311" stroke="#c9bfae" stroke-width="1.2"/><line x1="133" y1="318" x2="148" y2="318" stroke="#c9bfae" stroke-width="1.2"/></g>
+<g transform="rotate(4 99.0 283.0)"><rect x="86" y="266" width="26" height="34" rx="2" fill="#faf9f6" stroke="#5a534a" stroke-width="1.2"/><line x1="91" y1="274" x2="106" y2="274" stroke="#c9bfae" stroke-width="1.2"/><line x1="91" y1="281" x2="101" y2="281" stroke="#c9bfae" stroke-width="1.2"/><line x1="91" y1="288" x2="106" y2="288" stroke="#c9bfae" stroke-width="1.2"/></g>
+<g transform="rotate(-6 127.0 281.0)"><rect x="114" y="264" width="26" height="34" rx="2" fill="#faf9f6" stroke="#5a534a" stroke-width="1.2"/><line x1="119" y1="272" x2="134" y2="272" stroke="#c9bfae" stroke-width="1.2"/><line x1="119" y1="279" x2="129" y2="279" stroke="#c9bfae" stroke-width="1.2"/><line x1="119" y1="286" x2="134" y2="286" stroke="#c9bfae" stroke-width="1.2"/></g>
+<g transform="rotate(3 113.0 251.0)"><rect x="100" y="234" width="26" height="34" rx="2" fill="#faf9f6" stroke="#5a534a" stroke-width="1.2"/><line x1="105" y1="242" x2="120" y2="242" stroke="#c9bfae" stroke-width="1.2"/><line x1="105" y1="249" x2="115" y2="249" stroke="#c9bfae" stroke-width="1.2"/><line x1="105" y1="256" x2="120" y2="256" stroke="#c9bfae" stroke-width="1.2"/></g>
+<text x="150" y="228" font-family="JetBrains Mono, monospace" font-size="13" fill="#b85c00" text-anchor="start" >+1.000</text>
+<line x1="240" y1="206" x2="240" y2="194" stroke="#1a1714" stroke-width="1.6"/><circle cx="240" cy="191" r="4" fill="#b85c00" stroke="#1a1714" stroke-width="1.2"/>
+<rect x="216" y="206" width="48" height="36" rx="7" fill="#f2ede6" stroke="#1a1714" stroke-width="1.6"/>
+<circle cx="231" cy="222" r="4" fill="#1a1714"/><circle cx="249" cy="222" r="4" fill="#1a1714"/>
+<line x1="232" y1="234" x2="248" y2="234" stroke="#1a1714" stroke-width="1.6"/>
+<rect x="205" y="246" width="70" height="84" rx="6" fill="#f2ede6" stroke="#1a1714" stroke-width="1.6"/>
+<text x="240" y="284" font-family="JetBrains Mono, monospace" font-size="12" fill="#1a1714" text-anchor="middle" >ATS</text>
+<text x="240" y="302" font-family="JetBrains Mono, monospace" font-size="10" fill="#b85c00" text-anchor="middle" >match 31%</text>
+<path d="M284.0 330 L285.7 252.7 a14.3 14.3 0 0 1 28.6 0 L316.0 330 Z" fill="#faf9f6" stroke="#1a1714" stroke-width="1.6" stroke-linejoin="round"/>
+<circle cx="300" cy="237.6" r="12.6" fill="#faf9f6" stroke="#1a1714" stroke-width="1.6"/>
+<path d="M288.7 233.4 q4.2 -9.2 11.3 -9.2 q7.1 0 11.3 9.2" fill="none" stroke="#1a1714" stroke-width="1.6"/>
+<circle cx="295.8" cy="236.79999999999998" r="1.6" fill="#1a1714"/>
+<circle cx="304.2" cy="236.79999999999998" r="1.6" fill="#1a1714"/>
+<line x1="296.6" y1="243.1" x2="303.4" y2="243.1" stroke="#1a1714" stroke-width="1.6" stroke-linecap="round"/>
+<path d="M373.8 330 L375.7 241.7 a16.3 16.3 0 0 1 32.6 0 L410.2 330 Z" fill="#e8f5ee" stroke="#2d6a4f" stroke-width="1.6" stroke-linejoin="round"/>
+<circle cx="392" cy="224.4" r="14.4" fill="#faf9f6" stroke="#2d6a4f" stroke-width="1.6"/>
+<path d="M379.0 219.6 q4.8 -10.6 13.0 -10.6 q8.2 0 13.0 10.6" fill="none" stroke="#2d6a4f" stroke-width="1.6"/>
+<circle cx="387.2" cy="223.4" r="1.6" fill="#2d6a4f"/>
+<circle cx="396.8" cy="223.4" r="1.6" fill="#2d6a4f"/>
+<line x1="388.2" y1="230.6" x2="395.8" y2="230.6" stroke="#2d6a4f" stroke-width="1.6" stroke-linecap="round"/>
+<g transform="rotate(0 441.0 279.0)"><rect x="428" y="262" width="26" height="34" rx="2" fill="#faf9f6" stroke="#5a534a" stroke-width="1.2"/><line x1="433" y1="270" x2="448" y2="270" stroke="#c9bfae" stroke-width="1.2"/><line x1="433" y1="277" x2="443" y2="277" stroke="#c9bfae" stroke-width="1.2"/><line x1="433" y1="284" x2="448" y2="284" stroke="#c9bfae" stroke-width="1.2"/></g>
+<line x1="416" y1="300" x2="428" y2="288" stroke="#1a1714" stroke-width="4" stroke-linecap="round"/>
+<circle cx="440" cy="276" r="15" fill="#e8f5ee" fill-opacity="0.55" stroke="#1a1714" stroke-width="2.2"/>
+<path d="M524.0 330 L525.7 252.7 a14.3 14.3 0 0 1 28.6 0 L556.0 330 Z" fill="#faf9f6" stroke="#1a1714" stroke-width="1.6" stroke-linejoin="round"/>
+<circle cx="540" cy="237.6" r="12.6" fill="#faf9f6" stroke="#1a1714" stroke-width="1.6"/>
+<path d="M528.7 233.4 q4.2 -9.2 11.3 -9.2 q7.1 0 11.3 9.2" fill="none" stroke="#1a1714" stroke-width="1.6"/>
+<circle cx="535.8" cy="236.79999999999998" r="1.6" fill="#1a1714"/>
+<circle cx="544.2" cy="236.79999999999998" r="1.6" fill="#1a1714"/>
+<path d="M535.8 242.6 q4.2 2.9 8.4 0" fill="none" stroke="#1a1714" stroke-width="1.6" stroke-linecap="round"/>
+<path d="M584.0 330 L585.7 252.7 a14.3 14.3 0 0 1 28.6 0 L616.0 330 Z" fill="#e8f5ee" stroke="#2d6a4f" stroke-width="1.6" stroke-linejoin="round"/>
+<circle cx="600" cy="237.6" r="12.6" fill="#faf9f6" stroke="#2d6a4f" stroke-width="1.6"/>
+<path d="M588.7 233.4 q4.2 -9.2 11.3 -9.2 q7.1 0 11.3 9.2" fill="none" stroke="#2d6a4f" stroke-width="1.6"/>
+<circle cx="595.8" cy="236.79999999999998" r="1.6" fill="#2d6a4f"/>
+<circle cx="604.2" cy="236.79999999999998" r="1.6" fill="#2d6a4f"/>
+<path d="M595.8 242.6 q4.2 2.9 8.4 0" fill="none" stroke="#2d6a4f" stroke-width="1.6" stroke-linecap="round"/>
+<rect x="510" y="196" width="44" height="24" rx="14" fill="#faf9f6" stroke="#1a1714" stroke-width="1.4"/><path d="M523 219 L532 230 L541 219" fill="#faf9f6" stroke="#1a1714" stroke-width="1.4" stroke-linejoin="round"/><line x1="524" y1="220" x2="540" y2="220" stroke="#faf9f6" stroke-width="2.4"/><text x="532" y="213" font-family="Source Serif 4, Georgia, serif" font-size="14" fill="#1a1714" text-anchor="middle" >…</text>
+<rect x="584" y="190" width="52" height="24" rx="14" fill="#faf9f6" stroke="#1a1714" stroke-width="1.4"/><path d="M591 213 L600 224 L609 213" fill="#faf9f6" stroke="#1a1714" stroke-width="1.4" stroke-linejoin="round"/><line x1="592" y1="214" x2="608" y2="214" stroke="#faf9f6" stroke-width="2.4"/><text x="610" y="207" font-family="Source Serif 4, Georgia, serif" font-size="11" fill="#2d6a4f" text-anchor="middle" >e aí?</text>
+<rect x="694" y="266" width="66" height="44" rx="4" fill="#1a1714"/>
+<text x="727" y="294" font-family="JetBrains Mono, monospace" font-size="15" fill="#93c97a" text-anchor="middle" >&lt;/&gt;</text>
+<path d="M686 312 H768 L776 322 H678 Z" fill="#f2ede6" stroke="#1a1714" stroke-width="1.4" stroke-linejoin="round"/>
+<path d="M784.0 330 L785.7 252.7 a14.3 14.3 0 0 1 28.6 0 L816.0 330 Z" fill="#faf9f6" stroke="#1a1714" stroke-width="1.6" stroke-linejoin="round"/>
+<circle cx="800" cy="237.6" r="12.6" fill="#faf9f6" stroke="#1a1714" stroke-width="1.6"/>
+<path d="M788.7 233.4 q4.2 -9.2 11.3 -9.2 q7.1 0 11.3 9.2" fill="none" stroke="#1a1714" stroke-width="1.6"/>
+<circle cx="795.8" cy="236.79999999999998" r="1.6" fill="#1a1714"/>
+<circle cx="804.2" cy="236.79999999999998" r="1.6" fill="#1a1714"/>
+<path d="M795.8 242.6 q4.2 2.9 8.4 0" fill="none" stroke="#1a1714" stroke-width="1.6" stroke-linecap="round"/>
+<text x="112" y="384" font-family="Playfair Display, Georgia, serif" font-size="15" fill="#1a1714" text-anchor="middle" >1. Inscrição</text>
+<text x="112" y="404" font-family="Source Serif 4, Georgia, serif" font-size="12.5" fill="#5a534a" text-anchor="middle" >você + centenas</text>
+<text x="262" y="384" font-family="Playfair Display, Georgia, serif" font-size="15" fill="#1a1714" text-anchor="middle" >2. Peneira</text>
+<text x="262" y="404" font-family="Source Serif 4, Georgia, serif" font-size="12.5" fill="#5a534a" text-anchor="middle" >ATS ou estagiário</text>
+<text x="412" y="384" font-family="Playfair Display, Georgia, serif" font-size="15" fill="#1a1714" text-anchor="middle" >3. Análise</text>
+<text x="412" y="404" font-family="Source Serif 4, Georgia, serif" font-size="12.5" fill="#5a534a" text-anchor="middle" >RH relê o CV</text>
+<text x="568" y="384" font-family="Playfair Display, Georgia, serif" font-size="15" fill="#1a1714" text-anchor="middle" >4. Screening</text>
+<text x="568" y="404" font-family="Source Serif 4, Georgia, serif" font-size="12.5" fill="#5a534a" text-anchor="middle" >conversa com o RH</text>
+<text x="740" y="384" font-family="Playfair Display, Georgia, serif" font-size="15" fill="#1a1714" text-anchor="middle" >5. Técnica</text>
+<text x="740" y="404" font-family="Source Serif 4, Georgia, serif" font-size="12.5" fill="#5a534a" text-anchor="middle" >teste e entrevista</text>
+<path d="M70 428 V438 H630 V428" fill="none" stroke="#b85c00" stroke-width="1.4"/>
+<line x1="350" y1="438" x2="350" y2="448" stroke="#b85c00" stroke-width="1.4"/>
+<text x="350" y="468" font-family="Source Serif 4, Georgia, serif" font-size="14" fill="#b85c00" text-anchor="middle" font-style="italic">Quem avalia aqui não lê código: lê clareza, histórico e entrega</text>
+<path d="M680 428 V438 H800 V428" fill="none" stroke="#2d6a4f" stroke-width="1.4"/>
+<line x1="740" y1="438" x2="740" y2="448" stroke="#2d6a4f" stroke-width="1.4"/>
+<text x="740" y="468" font-family="Source Serif 4, Georgia, serif" font-size="14" fill="#2d6a4f" text-anchor="middle" font-style="italic">Agora, sim, código</text>
+<text x="430" y="516" font-family="Source Serif 4, Georgia, serif" font-size="12" fill="#8a8078" text-anchor="middle" >A ordem e os nomes das etapas variam de empresa para empresa; o padrão — filtros não técnicos primeiro — quase nunca muda.</text>
+
+</svg>

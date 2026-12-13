@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 580" width="860" height="580" role="img" aria-label="Tabela ilustrada com três exemplos de linha de currículo: à esquerda a versão vaga ou técnica, à direita a versão reescrita com o problema, o que foi feito e o resultado">
+<rect x="0" y="0" width="860" height="580" fill="#f5f0e8"/>
+<rect x="16" y="16" width="828" height="548" fill="none" stroke="#e2dbd0" stroke-width="1"/>
+<text x="48" y="60" font-family="JetBrains Mono, monospace" font-size="11" fill="#b85c00" text-anchor="start" letter-spacing="2.2">DICIONÁRIO: DO TECNIQUÊS PARA A ENTREGA</text>
+<text x="48" y="102" font-family="Playfair Display, Georgia, serif" font-size="27" fill="#1a1714" text-anchor="start" >Reescreva a linha, não a tecnologia</text>
+<text x="48" y="130" font-family="Source Serif 4, Georgia, serif" font-size="15" fill="#5a534a" text-anchor="start" >Cada linha do CV precisa responder: o que era, o que você fez, o que mudou.</text>
+<line x1="48" y1="152" x2="812" y2="152" stroke="#e2dbd0" stroke-width="1"/>
+<text x="66" y="182" font-family="JetBrains Mono, monospace" font-size="10.5" fill="#b85c00" text-anchor="start" letter-spacing="1.6">COMO COSTUMA ESTAR</text>
+<text x="404" y="182" font-family="JetBrains Mono, monospace" font-size="10.5" fill="#2d6a4f" text-anchor="start" letter-spacing="1.6">COMO O RH CONSEGUE LER</text>
+<rect x="48" y="196" width="290" height="94" rx="8" fill="#f2ede6" stroke="#b85c00" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="66" y="236" font-family="Source Serif 4, Georgia, serif" font-size="15" fill="#5a534a" text-anchor="start" font-style="italic">“Desenvolvi a página principal</text><text x="66" y="257" font-family="Source Serif 4, Georgia, serif" font-size="15" fill="#5a534a" text-anchor="start" font-style="italic">da empresa.”</text>
+<path d="M346 243 H380" stroke="#1a1714" stroke-width="1.6"/><path d="M374 237 L382 243 L374 249" fill="none" stroke="#1a1714" stroke-width="1.6" stroke-linejoin="round"/>
+<rect x="388" y="196" width="424" height="94" rx="8" fill="#faf9f6" stroke="#2d6a4f" stroke-width="1.2"/>
+<rect x="388" y="196" width="5" height="94" fill="#2d6a4f"/>
+<text x="406" y="224" font-family="Source Serif 4, Georgia, serif" font-size="14.5" fill="#1a1714" text-anchor="start" >Criei a landing page de captação de clientes</text>
+<text x="406" y="246" font-family="Source Serif 4, Georgia, serif" font-size="14.5" fill="#1a1714" text-anchor="start" >da campanha de lançamento: 1.200 cadastros</text>
+<text x="406" y="268" font-family="Source Serif 4, Georgia, serif" font-size="14.5" fill="#1a1714" text-anchor="start" >no primeiro mês.</text>
+<rect x="48" y="306" width="290" height="94" rx="8" fill="#f2ede6" stroke="#b85c00" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="66" y="346" font-family="Source Serif 4, Georgia, serif" font-size="15" fill="#5a534a" text-anchor="start" font-style="italic">“Migração de página PHP</text><text x="66" y="367" font-family="Source Serif 4, Georgia, serif" font-size="15" fill="#5a534a" text-anchor="start" font-style="italic">para Django.”</text>
+<path d="M346 353 H380" stroke="#1a1714" stroke-width="1.6"/><path d="M374 347 L382 353 L374 359" fill="none" stroke="#1a1714" stroke-width="1.6" stroke-linejoin="round"/>
+<rect x="388" y="306" width="424" height="94" rx="8" fill="#faf9f6" stroke="#2d6a4f" stroke-width="1.2"/>
+<rect x="388" y="306" width="5" height="94" fill="#2d6a4f"/>
+<text x="406" y="334" font-family="Source Serif 4, Georgia, serif" font-size="14.5" fill="#1a1714" text-anchor="start" >Migrei o painel de pedidos de PHP para Django</text>
+<text x="406" y="356" font-family="Source Serif 4, Georgia, serif" font-size="14.5" fill="#1a1714" text-anchor="start" >para eliminar quedas no fechamento do mês;</text>
+<text x="406" y="378" font-family="Source Serif 4, Georgia, serif" font-size="14.5" fill="#1a1714" text-anchor="start" >o tempo de resposta caiu de 4 s para 0,8 s.</text>
+<rect x="48" y="416" width="290" height="94" rx="8" fill="#f2ede6" stroke="#b85c00" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="66" y="456" font-family="Source Serif 4, Georgia, serif" font-size="15" fill="#5a534a" text-anchor="start" font-style="italic">“React, Node, Docker,</text><text x="66" y="477" font-family="Source Serif 4, Georgia, serif" font-size="15" fill="#5a534a" text-anchor="start" font-style="italic">AWS, Kubernetes.”</text>
+<path d="M346 463 H380" stroke="#1a1714" stroke-width="1.6"/><path d="M374 457 L382 463 L374 469" fill="none" stroke="#1a1714" stroke-width="1.6" stroke-linejoin="round"/>
+<rect x="388" y="416" width="424" height="94" rx="8" fill="#faf9f6" stroke="#2d6a4f" stroke-width="1.2"/>
+<rect x="388" y="416" width="5" height="94" fill="#2d6a4f"/>
+<text x="406" y="444" font-family="Source Serif 4, Georgia, serif" font-size="14.5" fill="#1a1714" text-anchor="start" >Coloquei no ar o sistema de agendamento usado</text>
+<text x="406" y="466" font-family="Source Serif 4, Georgia, serif" font-size="14.5" fill="#1a1714" text-anchor="start" >por 3 clínicas, substituindo a agenda em</text>
+<text x="406" y="488" font-family="Source Serif 4, Georgia, serif" font-size="14.5" fill="#1a1714" text-anchor="start" >papel — React no front, Node na API.</text>
+<text x="430" y="538" font-family="Source Serif 4, Georgia, serif" font-size="12" fill="#8a8078" text-anchor="middle" >Exemplos ilustrativos, inspirados nas linhas comentadas no post original. Use os números reais do seu trabalho.</text>
+
+</svg>
