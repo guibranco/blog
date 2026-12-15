@@ -65,7 +65,7 @@ That trick ended on 19/01/2012, when the US Department of Justice seized MegaUpl
   <div class="section-title-wrap"><h2>IIS: almost a decade of .NET Framework</h2></div>
 </div>
 
-At **Inovação** (2011–2018, and as a freelancer until 2021) the stack was .NET Framework, so the web server was IIS. The applications were ASP.NET MVC and Web API. They ran on Windows Server 2012 (IIS 8) and later a newer Windows Server, both on a machine in the company's own server room and on a remote server at Locaweb. <!-- TODO: confirm the second Windows Server version (2012 R2 = IIS 8.5, 2016 = IIS 10) and that naming Locaweb is OK -->
+At **Inovação** (2011–2018, and as a freelancer until 2021) the stack was .NET Framework, so the web server was IIS. The applications were ASP.NET MVC and Web API. They ran on Windows Server 2012 (IIS 8) and later a newer Windows Server, both on a machine in the company's own server room and on a remote server at a hosting provider. <!-- TODO: confirm the second Windows Server version (2012 R2 = IIS 8.5, 2016 = IIS 10) and whether to name the hosting provider (Locaweb) -->
 
 IIS works differently from everything else here. The first stop for a request is **HTTP.sys**, a Windows kernel-mode driver that accepts the connection, can serve cached responses without ever leaving the kernel, and queues requests for **worker processes** (`w3wp.exe`), one per *application pool*. The pool is IIS's unit of isolation: its own process, identity, .NET runtime version and recycling rules.
 
@@ -78,7 +78,7 @@ IIS works differently from everything else here. The first stop for a request is
 
 When `w3wp.exe` dies, every application in that pool goes down with it. IIS's built-in answer to slow leaks is **recycling**. By default an application pool recycles every **1,740 minutes (29 hours)**. IIS overlaps the old and new worker processes so there is usually no downtime, but anything in memory, like in-process session state, is lost. It is a safety net that can hide a leak for years. The fix is in the code; the recycle only buys time.
 
-**State in 2026:** IIS is still **version 10.0**, the same major version since Windows Server 2016. It is patched through Windows Update rather than released on its own. HTTP/3 is available natively from Windows Server 2022. For modern .NET, IIS hosts Kestrel-based applications through the **ASP.NET Core Module (ANCM)**, either in-process or as a reverse proxy to a separate process.
+**State in 2026:** IIS is still **version 10.0**, the same major version since Windows Server 2016. It is patched through Windows Update rather than released on its own. HTTP/3 is available natively from Windows Server 2022. For modern .NET, IIS hosts ASP.NET Core applications through the **ASP.NET Core Module (ANCM)** in one of two ways. **In-process**, the app runs inside `w3wp.exe` on IIS's own server implementation (`IISHttpServer`), and Kestrel isn't involved. **Out-of-process**, IIS reverse-proxies to the app running on Kestrel in a separate process.
 
 <div class="divider">· · ·</div>
 
@@ -155,7 +155,7 @@ There are two products with the same name:
   <div class="section-title-wrap"><h2>Kestrel: the server that ships inside your app</h2></div>
 </div>
 
-Kestrel is different in kind. It isn't a product you install. It is the HTTP server inside every ASP.NET Core application, so "running Kestrel" means running your own process. It is very fast for dynamic content, and in the benchmark below it answers a minimal API endpoint at almost 80,000 requests per second on one core. What it doesn't do is anything outside the application: no virtual hosts, no certificate automation, no `.htaccess`, no serving five sites from one config.
+Kestrel is different in kind. It isn't a product you install. It is ASP.NET Core's default, cross-platform HTTP server, so "running Kestrel" usually means running your own process. The exceptions are IIS in-process hosting and the Windows-only HTTP.sys server. It is very fast for dynamic content, and in the benchmark below it answers a minimal API endpoint at almost 80,000 requests per second on one core. What it doesn't do is anything outside the application: no virtual hosts, no certificate automation, no `.htaccess`, no serving five sites from one config.
 
 That is why I always put something in front of it:
 
@@ -297,7 +297,7 @@ For context on popularity, W3Techs' survey on 12/11/2026 had Cloudflare's edge a
   <p><strong>LiteSpeed</strong> — if you are on cPanel shared hosting, you probably already have it, and that's good news. OpenLiteSpeed is worth a look for a WordPress VPS with LSCache. Its static-file numbers were the best I measured.</p>
   <p><strong>Caddy</strong> — small setups, internal tools and side projects where automatic HTTPS and a four-line config are worth more than raw throughput. Excellent defaults; not my pick while NGINX is already wired into everything I run.</p>
   <p><strong>IIS</strong> — .NET Framework applications, Windows authentication, or an organisation that is all-in on Windows Server. For modern .NET on Linux there is no reason to choose it.</p>
-  <p><strong>Kestrel</strong> — always, if you write ASP.NET Core; it <em>is</em> your app. Expose it directly only when a platform already terminates TLS in front of it (Container Apps, App Service, a Kubernetes ingress). Otherwise put NGINX, Caddy or YARP in front, and keep the runtime patched, because a proxy won't save you from a parser bug.</p>
+  <p><strong>Kestrel</strong> — the default whenever you write ASP.NET Core outside IIS; it effectively <em>is</em> your app. Expose it directly only when a platform already terminates TLS in front of it (Container Apps, App Service, a Kubernetes ingress). Otherwise put NGINX, Caddy or YARP in front, and keep the runtime patched, because a proxy won't save you from a parser bug.</p>
 </div>
 
 <div class="references">
