@@ -533,7 +533,7 @@ A daily tem 25 minutos reservados, mas na prática oscila bastante: às vezes ac
 
 <div class="callout callout-tip">
   <div class="callout-label">A vantagem de empresa média que ninguém coloca no anúncio da vaga</div>
-  Eu tenho um <em>catch-up</em> quinzenal com o <strong>CTO</strong> — que acumula o papel global e o da operação irlandesa. E, quando eu entrei, o meu 1:1 mensal era <strong>diretamente com ele</strong>, porque ele atuava também como gestor direto da área.<br><br>
+  Eu tenho um <em>catch-up</em> quinzenal com o <strong>CTO</strong> — que é o CTO do grupo inteiro: não existe um CTO por país, é um só para as três empresas (África do Sul, Austrália e Irlanda), e ele está baseado aqui em Dublin. E, quando eu entrei, o meu 1:1 mensal era <strong>diretamente com ele</strong>, porque ele atuava também como gestor direto da área.<br><br>
   Compare com os capítulos anteriores: na Farfetch havia diretor de engenharia, head do domínio, engineering manager de cluster e group product manager acima de mim. Na Talabat, um VP de Engenharia que eu vi uma única vez, numa entrevista. Numa empresa média, a distância entre quem escreve o código e quem decide a direção é curta o suficiente para caber numa conversa de quinze em quinze dias. É um benefício real, e não aparece em nenhuma descrição de vaga.
 </div>
 
