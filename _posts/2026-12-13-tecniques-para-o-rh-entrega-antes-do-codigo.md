@@ -62,6 +62,11 @@ Repare na proporção: **quatro peneiras não técnicas antes de qualquer pessoa
 
 Eu já escrevi aqui sobre [a ilusão do portfólio]({{ site.baseurl }}/artigos/a-ilusao-do-portfolio-nao-vai-te-arrumar-emprego/) e sobre por que quem contrata não consegue avaliar candidato por repositório de estudo. Este texto é o outro lado da mesma moeda: mesmo quando você tem algo bom para mostrar, se mostrar para a pessoa errada, no formato errado, a resposta é a mesma — o silêncio.
 
+<div class="callout callout-tip">
+  <div class="callout-label">Leia também</div>
+  <a href="{{ site.baseurl }}/artigos/a-ilusao-do-portfolio-nao-vai-te-arrumar-emprego/"><strong>A ilusão do portfólio: por que aquela página com sua foto não vai te arrumar emprego</strong></a> — o que quem contrata olha de verdade, e por que repositório de estudo e página pessoal raramente entram na decisão.
+</div>
+
 <div class="divider">· · ·</div>
 
 <div class="section-header">
@@ -212,6 +217,11 @@ A estratégia que um dos comentários sugeriu é a certa, com outra justificativ
 1. **Para o ATS e o RH:** um currículo padrão, em uma coluna, em PDF ou texto, com cargo, empresa, período e entregas. Sem fotos, gráficos de nível de habilidade ou ícones no lugar de palavras.
 2. **Para o gestor e o time técnico:** o link do site, num lugar discreto do currículo, como complemento. Quem quiser explorar explora — na etapa em que isso faz diferença.
 3. **Para você:** se o site tem analytics, olhe os números. A pergunta que fiz no post original vale para qualquer pessoa com portfólio: das últimas cem vagas em que você se candidatou, em quantas alguém de fora do grupo clicou no link e ficou mais de cinco minutos? Se a resposta for perto de zero, o portfólio não está participando do seu processo seletivo — e o tempo investido nele pode ir para o currículo.
+
+<div class="callout callout-tip">
+  <div class="callout-label">Ferramenta: Clean CV Maker</div>
+  Para montar o currículo simples do item 1, eu mantenho o <a href="https://guilherme.stracini.com.br/clean-cv-maker/" target="_blank"><strong>Clean CV Maker</strong></a>: um gerador gratuito e open source de CV minimalista, com interface em português, que exporta em PDF, HTML ou JSON. Ele guarda várias versões do currículo no próprio navegador, então dá para ter uma versão por tipo de vaga sem depender de cadastro.
+</div>
 
 Não é que o RH “não entenda” o site. É que o site não foi feito para responder nenhuma das perguntas que o RH precisa responder.
 
