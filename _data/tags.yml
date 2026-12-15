@@ -64,6 +64,8 @@
   slug: arquitetura
   redirect_from:
     - /tags/arquitetura/
+- name: ats
+  slug: ats
 - name: "automação"
   slug: automacao
   redirect_from:
@@ -230,6 +232,8 @@
   slug: composer
   redirect_from:
     - /tags/composer/
+- name: comunicacao
+  slug: comunicacao
 - name: consultoria
   slug: consultoria
 - name: container
@@ -992,6 +996,8 @@
   slug: reactphp
 - name: recibos-verdes
   slug: recibos-verdes
+- name: recrutamento
+  slug: recrutamento
 - name: recursos
   slug: recursos
   redirect_from:

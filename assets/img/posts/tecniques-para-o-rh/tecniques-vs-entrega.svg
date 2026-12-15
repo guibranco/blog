@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 560" width="860" height="560" role="img" aria-label="Ilustração em dois quadros: à esquerda, o candidato fala uma lista de tecnologias e a recrutadora fica confusa; à direita, o mesmo candidato conta o problema que resolveu e o resultado, e a recrutadora anota que ele segue para a próxima etapa">
+<rect x="0" y="0" width="860" height="560" fill="#f5f0e8"/>
+<rect x="16" y="16" width="828" height="528" fill="none" stroke="#e2dbd0" stroke-width="1"/>
+<text x="48" y="60" font-family="JetBrains Mono, monospace" font-size="11" fill="#b85c00" text-anchor="start" letter-spacing="2.2">A MESMA EXPERIÊNCIA, DUAS VERSÕES</text>
+<text x="48" y="102" font-family="Playfair Display, Georgia, serif" font-size="27" fill="#1a1714" text-anchor="start" >Tecniquês × entrega</text>
+<text x="48" y="130" font-family="Source Serif 4, Georgia, serif" font-size="15" fill="#5a534a" text-anchor="start" >O recrutador não precisa entender a tecnologia. Precisa conseguir justificar o seu “sim”.</text>
+<line x1="48" y1="152" x2="812" y2="152" stroke="#e2dbd0" stroke-width="1"/>
+<rect x="40" y="168" width="380" height="320" rx="10" fill="#f2ede6" stroke="#e2dbd0" stroke-width="1"/>
+<text x="58" y="192" font-family="JetBrains Mono, monospace" font-size="11" fill="#b85c00" text-anchor="start" letter-spacing="1.6">VERSÃO TECNIQUÊS</text>
+<line x1="58" y1="470" x2="402" y2="470" stroke="#e2dbd0" stroke-width="1"/>
+<rect x="440" y="168" width="380" height="320" rx="10" fill="#faf9f6" stroke="#e2dbd0" stroke-width="1"/>
+<text x="458" y="192" font-family="JetBrains Mono, monospace" font-size="11" fill="#2d6a4f" text-anchor="start" letter-spacing="1.6">VERSÃO ENTREGA</text>
+<line x1="458" y1="470" x2="802" y2="470" stroke="#e2dbd0" stroke-width="1"/>
+<rect x="58" y="206" width="280" height="84" rx="14" fill="#faf9f6" stroke="#b85c00" stroke-width="1.4"/><path d="M99 289 L108 318 L117 289" fill="#faf9f6" stroke="#b85c00" stroke-width="1.4" stroke-linejoin="round"/><line x1="100" y1="290" x2="116" y2="290" stroke="#faf9f6" stroke-width="2.4"/>
+<text x="72" y="230" font-family="Source Serif 4, Georgia, serif" font-size="14" fill="#1a1714" text-anchor="start" >Implementei CQRS com MediatR, subi</text>
+<text x="72" y="251" font-family="Source Serif 4, Georgia, serif" font-size="14" fill="#1a1714" text-anchor="start" >tudo num cluster K8s e migrei o PHP</text>
+<text x="72" y="272" font-family="Source Serif 4, Georgia, serif" font-size="14" fill="#1a1714" text-anchor="start" >para Django com Celery e Redis…</text>
+<path d="M89.0 470 L91.0 378.0 a17.0 17.0 0 0 1 34.0 0 L127.0 470 Z" fill="#faf9f6" stroke="#1a1714" stroke-width="1.6" stroke-linejoin="round"/>
+<circle cx="108" cy="360.0" r="15.0" fill="#faf9f6" stroke="#1a1714" stroke-width="1.6"/>
+<path d="M94.5 355.0 q5.0 -11.0 13.5 -11.0 q8.5 0 13.5 11.0" fill="none" stroke="#1a1714" stroke-width="1.6"/>
+<circle cx="103.0" cy="359.0" r="1.6" fill="#1a1714"/>
+<circle cx="113.0" cy="359.0" r="1.6" fill="#1a1714"/>
+<path d="M103.0 366.0 q5.0 3.5 10.0 0" fill="none" stroke="#1a1714" stroke-width="1.6" stroke-linecap="round"/>
+<path d="M311.0 470 L313.0 378.0 a17.0 17.0 0 0 1 34.0 0 L349.0 470 Z" fill="#e8f5ee" stroke="#2d6a4f" stroke-width="1.6" stroke-linejoin="round"/>
+<circle cx="330" cy="360.0" r="15.0" fill="#faf9f6" stroke="#2d6a4f" stroke-width="1.6"/>
+<path d="M316.5 355.0 q5.0 -11.0 13.5 -11.0 q8.5 0 13.5 11.0" fill="none" stroke="#2d6a4f" stroke-width="1.6"/>
+<path d="M322.0 355.0 l6 0 M332.0 352.0 l6 3" stroke="#2d6a4f" stroke-width="1.4" stroke-linecap="round"/>
+<circle cx="325.0" cy="360.0" r="1.6" fill="#2d6a4f"/>
+<circle cx="335.0" cy="360.0" r="1.6" fill="#2d6a4f"/>
+<path d="M325.5 367.0 q2.2 -2.0 4.5 0 q2.2 2.0 4.5 0" fill="none" stroke="#2d6a4f" stroke-width="1.5" stroke-linecap="round"/>
+<rect x="300" y="300" width="60" height="26" rx="14" fill="#faf9f6" stroke="#2d6a4f" stroke-width="1.4"/><path d="M313 325 L322 336 L331 325" fill="#faf9f6" stroke="#2d6a4f" stroke-width="1.4" stroke-linejoin="round"/><line x1="314" y1="326" x2="330" y2="326" stroke="#faf9f6" stroke-width="2.4"/><text x="330" y="318" font-family="Source Serif 4, Georgia, serif" font-size="13" fill="#2d6a4f" text-anchor="middle" >hã?</text>
+<rect x="366" y="398" width="42" height="54" rx="3" fill="#faf9f6" stroke="#1a1714" stroke-width="1.2"/><rect x="378" y="394" width="18" height="7" rx="2" fill="#8a8078"/><text x="387" y="432" font-family="JetBrains Mono, monospace" font-size="13" fill="#b85c00" text-anchor="middle" >???</text>
+<rect x="458" y="206" width="312" height="84" rx="14" fill="#faf9f6" stroke="#2d6a4f" stroke-width="1.4"/><path d="M499 289 L508 318 L517 289" fill="#faf9f6" stroke="#2d6a4f" stroke-width="1.4" stroke-linejoin="round"/><line x1="500" y1="290" x2="516" y2="290" stroke="#faf9f6" stroke-width="2.4"/>
+<text x="472" y="230" font-family="Source Serif 4, Georgia, serif" font-size="14" fill="#1a1714" text-anchor="start" >Refiz o cadastro de clientes. A tela</text>
+<text x="472" y="251" font-family="Source Serif 4, Georgia, serif" font-size="14" fill="#1a1714" text-anchor="start" >levava 6 segundos e passou a abrir</text>
+<text x="472" y="272" font-family="Source Serif 4, Georgia, serif" font-size="14" fill="#1a1714" text-anchor="start" >em 1 — os chamados de lentidão sumiram.</text>
+<path d="M489.0 470 L491.0 378.0 a17.0 17.0 0 0 1 34.0 0 L527.0 470 Z" fill="#faf9f6" stroke="#1a1714" stroke-width="1.6" stroke-linejoin="round"/>
+<circle cx="508" cy="360.0" r="15.0" fill="#faf9f6" stroke="#1a1714" stroke-width="1.6"/>
+<path d="M494.5 355.0 q5.0 -11.0 13.5 -11.0 q8.5 0 13.5 11.0" fill="none" stroke="#1a1714" stroke-width="1.6"/>
+<circle cx="503.0" cy="359.0" r="1.6" fill="#1a1714"/>
+<circle cx="513.0" cy="359.0" r="1.6" fill="#1a1714"/>
+<path d="M502.5 365.0 q5.5 6.0 11.0 0 Z" fill="#1a1714" stroke="#1a1714" stroke-width="1.2" stroke-linejoin="round"/>
+<path d="M711.0 470 L713.0 378.0 a17.0 17.0 0 0 1 34.0 0 L749.0 470 Z" fill="#e8f5ee" stroke="#2d6a4f" stroke-width="1.6" stroke-linejoin="round"/>
+<circle cx="730" cy="360.0" r="15.0" fill="#faf9f6" stroke="#2d6a4f" stroke-width="1.6"/>
+<path d="M716.5 355.0 q5.0 -11.0 13.5 -11.0 q8.5 0 13.5 11.0" fill="none" stroke="#2d6a4f" stroke-width="1.6"/>
+<circle cx="725.0" cy="359.0" r="1.6" fill="#2d6a4f"/>
+<circle cx="735.0" cy="359.0" r="1.6" fill="#2d6a4f"/>
+<path d="M724.5 365.0 q5.5 6.0 11.0 0 Z" fill="#2d6a4f" stroke="#2d6a4f" stroke-width="1.2" stroke-linejoin="round"/>
+<rect x="694" y="300" width="92" height="26" rx="14" fill="#faf9f6" stroke="#2d6a4f" stroke-width="1.4"/><path d="M707 325 L716 336 L725 325" fill="#faf9f6" stroke="#2d6a4f" stroke-width="1.4" stroke-linejoin="round"/><line x1="708" y1="326" x2="724" y2="326" stroke="#faf9f6" stroke-width="2.4"/><text x="740" y="318" font-family="Source Serif 4, Georgia, serif" font-size="13" fill="#2d6a4f" text-anchor="middle" >entendi!</text>
+<rect x="766" y="398" width="42" height="54" rx="3" fill="#faf9f6" stroke="#1a1714" stroke-width="1.2"/><rect x="778" y="394" width="18" height="7" rx="2" fill="#8a8078"/><path d="M778 416 l5 5 l9 -10 M778 438 l5 5 l9 -10" fill="none" stroke="#2d6a4f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="430" y="520" font-family="Source Serif 4, Georgia, serif" font-size="12" fill="#8a8078" text-anchor="middle" >Exemplo ilustrativo. Os números do seu caso precisam ser os seus — e precisam ser verdadeiros.</text>
+
+</svg>

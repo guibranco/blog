@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 560" width="860" height="560" role="img" aria-label="Comparação: à esquerda, um portfólio em formato de editor de código escuro com árvore de arquivos e terminal pedindo um comando; à direita, um currículo de uma página com cargos em destaque e resultados em números, com o caminho de leitura em F do recrutador; no meio, um cronômetro marcando 7,4 segundos">
+<rect x="0" y="0" width="860" height="560" fill="#f5f0e8"/>
+<rect x="16" y="16" width="828" height="528" fill="none" stroke="#e2dbd0" stroke-width="1"/>
+<text x="48" y="60" font-family="JetBrains Mono, monospace" font-size="11" fill="#b85c00" text-anchor="start" letter-spacing="2.2">O QUE CABE EM UMA TRIAGEM</text>
+<text x="48" y="102" font-family="Playfair Display, Georgia, serif" font-size="27" fill="#1a1714" text-anchor="start" >Sete segundos e meio</text>
+<text x="48" y="130" font-family="Source Serif 4, Georgia, serif" font-size="15" fill="#5a534a" text-anchor="start" >Tempo médio da triagem inicial de um currículo no estudo de eye-tracking da Ladders (2018).</text>
+<line x1="48" y1="152" x2="812" y2="152" stroke="#e2dbd0" stroke-width="1"/>
+<rect x="48" y="176" width="340" height="270" rx="8" fill="#1e1c18" stroke="#1a1714" stroke-width="1.2"/>
+<rect x="48" y="176" width="340" height="22" rx="8" fill="#2b2822"/><rect x="48" y="188" width="340" height="10" fill="#2b2822"/>
+<circle cx="62" cy="187" r="4" fill="#e06c5a"/><circle cx="75" cy="187" r="4" fill="#e0b25a"/><circle cx="88" cy="187" r="4" fill="#7fb069"/><rect x="48" y="198" width="92" height="248" fill="#25221d"/>
+<text x="56" y="218" font-family="JetBrains Mono, monospace" font-size="10" fill="#d8d2c6" text-anchor="start" xml:space="preserve">v portfolio</text>
+<text x="56" y="235" font-family="JetBrains Mono, monospace" font-size="10" fill="#a59f93" text-anchor="start" xml:space="preserve">  sobre.md</text>
+<text x="56" y="252" font-family="JetBrains Mono, monospace" font-size="10" fill="#a59f93" text-anchor="start" xml:space="preserve">  stack.json</text>
+<text x="56" y="269" font-family="JetBrains Mono, monospace" font-size="10" fill="#a59f93" text-anchor="start" xml:space="preserve">  projetos/</text>
+<text x="56" y="286" font-family="JetBrains Mono, monospace" font-size="10" fill="#a59f93" text-anchor="start" xml:space="preserve">  contato.ts</text>
+<text x="56" y="303" font-family="JetBrains Mono, monospace" font-size="10" fill="#a59f93" text-anchor="start" xml:space="preserve">  easter-eggs/</text>
+<text x="56" y="320" font-family="JetBrains Mono, monospace" font-size="10" fill="#a59f93" text-anchor="start" xml:space="preserve">  .vimrc</text>
+<rect x="144" y="200" width="67" height="18" fill="#1e1c18"/><text x="152" y="213" font-family="JetBrains Mono, monospace" font-size="10" fill="#d8d2c6" text-anchor="start" >sobre.md</text>
+<rect x="213.2" y="200" width="80" height="18" fill="#2b2822"/><text x="221.2" y="213" font-family="JetBrains Mono, monospace" font-size="10" fill="#8a8078" text-anchor="start" >stack.json</text>
+<text x="148" y="238" font-family="JetBrains Mono, monospace" font-size="10" fill="#5a534a" text-anchor="start" >1</text><text x="164" y="238" font-family="JetBrains Mono, monospace" font-size="10" fill="#93c97a" text-anchor="start" xml:space="preserve"># Olá, mundo ~</text>
+<text x="148" y="255" font-family="JetBrains Mono, monospace" font-size="10" fill="#5a534a" text-anchor="start" >2</text><text x="164" y="255" font-family="JetBrains Mono, monospace" font-size="10" fill="#e0b25a" text-anchor="start" xml:space="preserve">const dev = {</text>
+<text x="148" y="272" font-family="JetBrains Mono, monospace" font-size="10" fill="#5a534a" text-anchor="start" >3</text><text x="164" y="272" font-family="JetBrains Mono, monospace" font-size="10" fill="#d8d2c6" text-anchor="start" xml:space="preserve">  stack: [ … 23 itens ],</text>
+<text x="148" y="289" font-family="JetBrains Mono, monospace" font-size="10" fill="#5a534a" text-anchor="start" >4</text><text x="164" y="289" font-family="JetBrains Mono, monospace" font-size="10" fill="#d8d2c6" text-anchor="start" xml:space="preserve">  vibe: 'dark mode',</text>
+<text x="148" y="306" font-family="JetBrains Mono, monospace" font-size="10" fill="#5a534a" text-anchor="start" >5</text><text x="164" y="306" font-family="JetBrains Mono, monospace" font-size="10" fill="#e0b25a" text-anchor="start" xml:space="preserve">};</text>
+<rect x="140" y="346" width="248" height="100" fill="#171512"/>
+<text x="148" y="364" font-family="JetBrains Mono, monospace" font-size="9" fill="#8a8078" text-anchor="start" letter-spacing="1.5">TERMINAL</text>
+<text x="148" y="384" font-family="JetBrains Mono, monospace" font-size="10" fill="#93c97a" text-anchor="start" >$ digite 'help' para começar</text>
+<text x="148" y="402" font-family="JetBrains Mono, monospace" font-size="10" fill="#d8d2c6" text-anchor="start" >$ _</text>
+<text x="148" y="428" font-family="JetBrains Mono, monospace" font-size="10" fill="#5a534a" text-anchor="start" >experiência? cd projetos/</text>
+<g transform="rotate(-8 300 300)"><rect x="216" y="286" width="170" height="44" rx="6" fill="#fbeedd" fill-opacity="0.94" stroke="#b85c00" stroke-width="2"/><text x="301" y="304" font-family="Source Serif 4, Georgia, serif" font-size="13" fill="#b85c00" text-anchor="middle" >Onde está o que</text><text x="301" y="321" font-family="Source Serif 4, Georgia, serif" font-size="13" fill="#b85c00" text-anchor="middle" >você entregou?</text></g>
+<rect x="425" y="256" width="10" height="8" fill="#1a1714"/><circle cx="430" cy="300" r="34" fill="#faf9f6" stroke="#1a1714" stroke-width="2"/>
+<path d="M430 300 L430 266 A34 34 0 0 1 462.3 289.5 Z" fill="#fbeedd" stroke="none"/>
+<text x="430" y="306" font-family="Playfair Display, Georgia, serif" font-size="15" fill="#b85c00" text-anchor="middle" >7,4 s</text>
+<rect x="484" y="170" width="260" height="300" fill="#e2dbd0"/><rect x="480" y="166" width="260" height="300" fill="#ffffff" stroke="#1a1714" stroke-width="1.2"/>
+<rect x="498" y="184" width="130" height="10" fill="#1a1714"/><rect x="498" y="200" width="200" height="5" fill="#c9bfae"/><rect x="498" y="210" width="170" height="5" fill="#c9bfae"/>
+<rect x="498" y="232" width="120" height="8" fill="#1a1714"/><rect x="680" y="232" width="40" height="6" fill="#c9bfae"/>
+<circle cx="502" cy="252.5" r="2" fill="#5a534a"/><rect x="510" y="250" width="150" height="5" fill="#c9bfae"/><rect x="666" y="249" width="32" height="7" rx="2" fill="#e8f5ee" stroke="#2d6a4f" stroke-width="0.8"/>
+<circle cx="502" cy="265.5" r="2" fill="#5a534a"/><rect x="510" y="263" width="120" height="5" fill="#c9bfae"/><rect x="636" y="262" width="32" height="7" rx="2" fill="#e8f5ee" stroke="#2d6a4f" stroke-width="0.8"/>
+<rect x="498" y="294" width="106" height="8" fill="#1a1714"/><rect x="680" y="294" width="40" height="6" fill="#c9bfae"/>
+<circle cx="502" cy="314.5" r="2" fill="#5a534a"/><rect x="510" y="312" width="150" height="5" fill="#c9bfae"/><rect x="666" y="311" width="32" height="7" rx="2" fill="#e8f5ee" stroke="#2d6a4f" stroke-width="0.8"/>
+<circle cx="502" cy="327.5" r="2" fill="#5a534a"/><rect x="510" y="325" width="120" height="5" fill="#c9bfae"/><rect x="636" y="324" width="32" height="7" rx="2" fill="#e8f5ee" stroke="#2d6a4f" stroke-width="0.8"/>
+<rect x="498" y="356" width="92" height="8" fill="#1a1714"/><rect x="680" y="356" width="40" height="6" fill="#c9bfae"/>
+<circle cx="502" cy="376.5" r="2" fill="#5a534a"/><rect x="510" y="374" width="150" height="5" fill="#c9bfae"/><rect x="666" y="373" width="32" height="7" rx="2" fill="#e8f5ee" stroke="#2d6a4f" stroke-width="0.8"/>
+<circle cx="502" cy="389.5" r="2" fill="#5a534a"/><rect x="510" y="387" width="120" height="5" fill="#c9bfae"/><rect x="636" y="386" width="32" height="7" rx="2" fill="#e8f5ee" stroke="#2d6a4f" stroke-width="0.8"/>
+<path d="M490 190 H718 M490 236 H680 M490 190 V416 M490 298 H640" fill="none" stroke="#b85c00" stroke-width="2.2" stroke-dasharray="5 4" stroke-linecap="round" opacity="0.85"/>
+<text x="218" y="476" font-family="Playfair Display, Georgia, serif" font-size="15" fill="#1a1714" text-anchor="middle" >Portfólio em formato de IDE</text><text x="218" y="494" font-family="Source Serif 4, Georgia, serif" font-size="12.5" fill="#5a534a" text-anchor="middle" >bonito, mas exige exploração</text>
+<text x="610" y="492" font-family="Playfair Display, Georgia, serif" font-size="15" fill="#1a1714" text-anchor="middle" >CV de uma página</text><text x="610" y="510" font-family="Source Serif 4, Georgia, serif" font-size="12.5" fill="#5a534a" text-anchor="middle" >cargo, período e resultado à vista</text>
+
+</svg>
