@@ -116,6 +116,8 @@
   slug: beach-club
 - name: beer
   slug: beer
+- name: benchmark
+  slug: benchmark
 - name: bet365
   slug: bet365
 - name: big-tech
@@ -150,6 +152,8 @@
   slug: build
 - name: cache
   slug: cache
+- name: caddy
+  slug: caddy
 - name: cagliari
   slug: cagliari
 - name: cairo
@@ -578,6 +582,8 @@
   slug: idade
   redirect_from:
     - /tags/idade/
+- name: iis
+  slug: iis
 - name: ilha-orange
   slug: ilha-orange
 - name: imposto
@@ -720,6 +726,8 @@
   slug: linux
   redirect_from:
     - /tags/linux/
+- name: litespeed
+  slug: litespeed
 - name: llm
   slug: llm
 - name: load-balancing
@@ -860,6 +868,8 @@
   slug: open-source
   redirect_from:
     - /tags/open-source/
+- name: openlitespeed
+  slug: openlitespeed
 - name: openvpn
   slug: openvpn
 - name: oportunidades
@@ -1024,6 +1034,8 @@
   slug: reserva-de-emergencia
 - name: resharper
   slug: resharper
+- name: reverse-proxy
+  slug: reverse-proxy
 - name: revolut
   slug: revolut
 - name: rolling-deploy
@@ -1064,6 +1076,8 @@
     - /tags/sdk/
 - name: search
   slug: search
+- name: security
+  slug: security
 - name: seguranca
   slug: seguranca
 - name: seguros
