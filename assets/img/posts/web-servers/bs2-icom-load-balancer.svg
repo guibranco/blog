@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 360" width="900" height="360" role="img" aria-label="Inside the bank&#x27;s data center, internal systems called NGINX, which load-balanced requests across several instances of the in-house icom service. That service translated between the bank&#x27;s internal side and the RSFN, the private network that reaches the Central Bank&#x27;s ICOM interface for the instant payments system SPI.">
+<defs>
+<marker id="a-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5a534a"/></marker>
+<marker id="a-green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2d6a4f"/></marker>
+<marker id="a-orange" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b85c00"/></marker>
+<marker id="a-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9b2c2c"/></marker>
+</defs>
+<rect width="900" height="360" fill="#f5f0e8"/>
+<text x="20" y="26" text-anchor="start" font-family="Source Serif 4, Georgia, serif" font-size="15" fill="#1a1714" font-weight="600">BS2 (2019–2021): NGINX as the load balancer in front of our ICOM service</text>
+<text x="20" y="44" text-anchor="start" font-family="JetBrains Mono, monospace" font-size="9.5" fill="#5a534a">everything on physical servers in the bank&#x27;s own (colocated) data center — no PaaS/IaaS for this path yet</text>
+<rect x="14" y="64" width="604" height="248" rx="8" fill="none" stroke="#d8cfc2" stroke-width="1.2" stroke-dasharray="6 4"/>
+<text x="26" y="82" text-anchor="start" font-family="JetBrains Mono, monospace" font-size="9" fill="#8a8078">bank data center (colocation)</text>
+<rect x="28" y="120" width="160" height="110" rx="6" fill="#f2ede6" stroke="#d8cfc2" stroke-width="1"/>
+<text x="40" y="140" text-anchor="start" font-family="Source Serif 4, Georgia, serif" font-size="12" fill="#1a1714" font-weight="600">Internal systems</text>
+<text x="40" y="157" text-anchor="start" font-family="JetBrains Mono, monospace" font-size="9" fill="#5a534a">core banking</text>
+<text x="40" y="171" text-anchor="start" font-family="JetBrains Mono, monospace" font-size="9" fill="#5a534a">accounts / ledger</text>
+<text x="40" y="185" text-anchor="start" font-family="JetBrains Mono, monospace" font-size="9" fill="#5a534a">Pix front-ends</text>
+<rect x="232" y="132" width="130" height="86" rx="6" fill="#e8f5ee" stroke="#2d6a4f" stroke-width="1"/>
+<text x="244" y="152" text-anchor="start" font-family="Source Serif 4, Georgia, serif" font-size="12" fill="#2d6a4f" font-weight="600">NGINX</text>
+<text x="244" y="169" text-anchor="start" font-family="JetBrains Mono, monospace" font-size="9" fill="#2d6a4f">load balancer</text>
+<text x="244" y="183" text-anchor="start" font-family="JetBrains Mono, monospace" font-size="9" fill="#5a534a">upstream pool</text>
+<text x="244" y="197" text-anchor="start" font-family="JetBrains Mono, monospace" font-size="9" fill="#5a534a">physical servers</text>
+<rect x="410" y="96" width="190" height="50" rx="6" fill="#ffffff" stroke="#d8cfc2" stroke-width="1"/>
+<text x="422" y="116" text-anchor="start" font-family="Source Serif 4, Georgia, serif" font-size="12" fill="#1a1714" font-weight="600">icom service #1</text>
+<text x="422" y="133" text-anchor="start" font-family="JetBrains Mono, monospace" font-size="9" fill="#5a534a">internal &lt;-&gt; RSFN translation</text>
+<path d="M362,175 L406,121" fill="none" stroke="#2d6a4f" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#a-green)"/>
+<rect x="410" y="158" width="190" height="50" rx="6" fill="#ffffff" stroke="#d8cfc2" stroke-width="1"/>
+<text x="422" y="178" text-anchor="start" font-family="Source Serif 4, Georgia, serif" font-size="12" fill="#1a1714" font-weight="600">icom service #2</text>
+<text x="422" y="195" text-anchor="start" font-family="JetBrains Mono, monospace" font-size="9" fill="#5a534a">internal &lt;-&gt; RSFN translation</text>
+<path d="M362,175 L406,183" fill="none" stroke="#2d6a4f" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#a-green)"/>
+<rect x="410" y="220" width="190" height="50" rx="6" fill="#ffffff" stroke="#d8cfc2" stroke-width="1"/>
+<text x="422" y="240" text-anchor="start" font-family="Source Serif 4, Georgia, serif" font-size="12" fill="#1a1714" font-weight="600">icom service #n</text>
+<text x="422" y="257" text-anchor="start" font-family="JetBrains Mono, monospace" font-size="9" fill="#5a534a">internal &lt;-&gt; RSFN translation</text>
+<path d="M362,175 L406,245" fill="none" stroke="#2d6a4f" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#a-green)"/>
+<path d="M188,175 L228,175" fill="none" stroke="#5a534a" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#a-ink)" marker-start="url(#a-ink)"/>
+<rect x="660" y="104" width="220" height="70" rx="6" fill="#f2ede6" stroke="#d8cfc2" stroke-width="1"/>
+<text x="672" y="124" text-anchor="start" font-family="Source Serif 4, Georgia, serif" font-size="12" fill="#1a1714" font-weight="600">RSFN</text>
+<text x="672" y="141" text-anchor="start" font-family="JetBrains Mono, monospace" font-size="9" fill="#5a534a">private network of the</text>
+<text x="672" y="155" text-anchor="start" font-family="JetBrains Mono, monospace" font-size="9" fill="#5a534a">Brazilian financial system</text>
+<rect x="660" y="204" width="220" height="92" rx="6" fill="#ffffff" stroke="#b85c00" stroke-width="1"/>
+<text x="672" y="224" text-anchor="start" font-family="Source Serif 4, Georgia, serif" font-size="12" fill="#b85c00" font-weight="600">Banco Central do Brasil</text>
+<text x="672" y="241" text-anchor="start" font-family="JetBrains Mono, monospace" font-size="9" fill="#b85c00">ICOM — SPI comm. interface</text>
+<text x="672" y="255" text-anchor="start" font-family="JetBrains Mono, monospace" font-size="9" fill="#5a534a">SPI (Pix settlement)</text>
+<text x="672" y="269" text-anchor="start" font-family="JetBrains Mono, monospace" font-size="9" fill="#5a534a">IP allow-list + mTLS certs</text>
+<path d="M600,139 L656,139" fill="none" stroke="#5a534a" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#a-ink)" marker-start="url(#a-ink)"/>
+<path d="M770,174 L770,200" fill="none" stroke="#b85c00" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#a-orange)" marker-start="url(#a-orange)"/>
+<text x="20" y="340" text-anchor="start" font-family="Source Serif 4, Georgia, serif" font-size="9.5" fill="#5a534a" font-style="italic">The infrastructure, NGINX included, was owned by the bank&#x27;s architect.</text>
+</svg>

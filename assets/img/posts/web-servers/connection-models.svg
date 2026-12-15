@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 380" width="900" height="380" role="img" aria-label="Five process models side by side. Apache event MPM: a parent process with child processes, each with a listener thread and worker threads. NGINX and OpenLiteSpeed: a master and a few event-loop workers, one per core. Caddy: a single Go process with a goroutine per connection. IIS: the HTTP.sys kernel driver queues requests for w3wp.exe worker processes per application pool. Kestrel: managed sockets on the .NET thread pool, run standalone, behind a reverse proxy, or out-of-process behind IIS through the ASP.NET Core Module.">
+<defs>
+<marker id="a-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5a534a"/></marker>
+<marker id="a-green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2d6a4f"/></marker>
+<marker id="a-orange" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b85c00"/></marker>
+<marker id="a-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9b2c2c"/></marker>
+</defs>
+<rect width="900" height="380" fill="#f5f0e8"/>
+<text x="20" y="26" text-anchor="start" font-family="Source Serif 4, Georgia, serif" font-size="15" fill="#1a1714" font-weight="600">How each server holds a connection</text>
+<text x="20" y="44" text-anchor="start" font-family="JetBrains Mono, monospace" font-size="9.5" fill="#5a534a">the architecture explains most of the benchmark — and most of the memory column</text>
+<rect x="20" y="64" width="168" height="282" rx="6" fill="#ffffff" stroke="#d8cfc2" stroke-width="1"/>
+<rect x="20" y="64" width="168" height="30" rx="6" fill="#b85c00" opacity="0.12"/>
+<text x="30" y="84" text-anchor="start" font-family="Source Serif 4, Georgia, serif" font-size="11.5" fill="#b85c00" font-weight="600">Apache (event MPM)</text>
+<text x="30" y="114" text-anchor="start" font-family="JetBrains Mono, monospace" font-size="8.6" fill="#1a1714">parent (root)</text>
+<text x="30" y="129" text-anchor="start" font-family="JetBrains Mono, monospace" font-size="8.6" fill="#1a1714">├ child process</text>
+<text x="30" y="144" text-anchor="start" font-family="JetBrains Mono, monospace" font-size="8.6" fill="#1a1714">│  ├ listener thread</text>
+<text x="30" y="159" text-anchor="start" font-family="JetBrains Mono, monospace" font-size="8.6" fill="#1a1714">│  │  keeps idle</text>
+<text x="30" y="174" text-anchor="start" font-family="JetBrains Mono, monospace" font-size="8.6" fill="#1a1714">│  │  keep-alives</text>
+<text x="30" y="189" text-anchor="start" font-family="JetBrains Mono, monospace" font-size="8.6" fill="#1a1714">│  └ N worker threads</text>
+<text x="30" y="204" text-anchor="start" font-family="JetBrains Mono, monospace" font-size="8.6" fill="#1a1714">└ child process …</text>
+<line x1="30" y1="225" x2="178" y2="225" stroke="#d8cfc2"/>
+<text x="30" y="245" text-anchor="start" font-family="JetBrains Mono, monospace" font-size="8.8" fill="#5a534a">process + threads</text>
+<text x="30" y="260" text-anchor="start" font-family="JetBrains Mono, monospace" font-size="8.8" fill="#5a534a">modules in-process</text>
+<text x="30" y="275" text-anchor="start" font-family="JetBrains Mono, monospace" font-size="8.8" fill="#5a534a">.htaccess per dir</text>
+<text x="30" y="290" text-anchor="start" font-family="JetBrains Mono, monospace" font-size="8.8" fill="#b85c00" font-weight="600">→ flexible, heavier</text>
+<rect x="196" y="64" width="168" height="282" rx="6" fill="#ffffff" stroke="#d8cfc2" stroke-width="1"/>
+<rect x="196" y="64" width="168" height="30" rx="6" fill="#2d6a4f" opacity="0.12"/>
+<text x="206" y="84" text-anchor="start" font-family="Source Serif 4, Georgia, serif" font-size="11.5" fill="#2d6a4f" font-weight="600">NGINX · OpenLiteSpeed</text>
+<text x="206" y="114" text-anchor="start" font-family="JetBrains Mono, monospace" font-size="8.6" fill="#1a1714">master (config, signals)</text>
+<text x="206" y="129" text-anchor="start" font-family="JetBrains Mono, monospace" font-size="8.6" fill="#1a1714">├ worker #1 — epoll</text>
+<text x="206" y="144" text-anchor="start" font-family="JetBrains Mono, monospace" font-size="8.6" fill="#1a1714">├ worker #2 — epoll</text>
+<text x="206" y="159" text-anchor="start" font-family="JetBrains Mono, monospace" font-size="8.6" fill="#1a1714">└ … one per core</text>
+<text x="206" y="174" text-anchor="start" font-family="JetBrains Mono, monospace" font-size="8.6" fill="#1a1714"></text>
+<text x="206" y="189" text-anchor="start" font-family="JetBrains Mono, monospace" font-size="8.6" fill="#1a1714">each worker owns</text>
+<text x="206" y="204" text-anchor="start" font-family="JetBrains Mono, monospace" font-size="8.6" fill="#1a1714">thousands of sockets</text>
+<line x1="206" y1="225" x2="354" y2="225" stroke="#d8cfc2"/>
+<text x="206" y="245" text-anchor="start" font-family="JetBrains Mono, monospace" font-size="8.8" fill="#5a534a">event loop, no thread</text>
+<text x="206" y="260" text-anchor="start" font-family="JetBrains Mono, monospace" font-size="8.8" fill="#5a534a">per connection</text>
+<text x="206" y="275" text-anchor="start" font-family="JetBrains Mono, monospace" font-size="8.8" fill="#5a534a">tiny memory per conn</text>
+<text x="206" y="290" text-anchor="start" font-family="JetBrains Mono, monospace" font-size="8.8" fill="#2d6a4f" font-weight="600">→ static + proxy king</text>
+<rect x="372" y="64" width="168" height="282" rx="6" fill="#ffffff" stroke="#d8cfc2" stroke-width="1"/>
+<rect x="372" y="64" width="168" height="30" rx="6" fill="#2d6a4f" opacity="0.12"/>
+<text x="382" y="84" text-anchor="start" font-family="Source Serif 4, Georgia, serif" font-size="11.5" fill="#2d6a4f" font-weight="600">Caddy</text>
+<text x="382" y="114" text-anchor="start" font-family="JetBrains Mono, monospace" font-size="8.6" fill="#1a1714">one Go process</text>
+<text x="382" y="129" text-anchor="start" font-family="JetBrains Mono, monospace" font-size="8.6" fill="#1a1714">├ netpoller (epoll)</text>
+<text x="382" y="144" text-anchor="start" font-family="JetBrains Mono, monospace" font-size="8.6" fill="#1a1714">├ goroutine / conn</text>
+<text x="382" y="159" text-anchor="start" font-family="JetBrains Mono, monospace" font-size="8.6" fill="#1a1714">├ goroutine / conn</text>
+<text x="382" y="174" text-anchor="start" font-family="JetBrains Mono, monospace" font-size="8.6" fill="#1a1714">└ GC + certmagic</text>
+<text x="382" y="189" text-anchor="start" font-family="JetBrains Mono, monospace" font-size="8.6" fill="#1a1714"></text>
+<text x="382" y="204" text-anchor="start" font-family="JetBrains Mono, monospace" font-size="8.6" fill="#1a1714">GOMAXPROCS = cores</text>
+<line x1="382" y1="225" x2="530" y2="225" stroke="#d8cfc2"/>
+<text x="382" y="245" text-anchor="start" font-family="JetBrains Mono, monospace" font-size="8.8" fill="#5a534a">memory-safe (Go)</text>
+<text x="382" y="260" text-anchor="start" font-family="JetBrains Mono, monospace" font-size="8.8" fill="#5a534a">auto HTTPS built in</text>
+<text x="382" y="275" text-anchor="start" font-family="JetBrains Mono, monospace" font-size="8.8" fill="#5a534a">more CPU per request</text>
+<text x="382" y="290" text-anchor="start" font-family="JetBrains Mono, monospace" font-size="8.8" fill="#2d6a4f" font-weight="600">→ simplicity first</text>
+<rect x="548" y="64" width="168" height="282" rx="6" fill="#ffffff" stroke="#d8cfc2" stroke-width="1"/>
+<rect x="548" y="64" width="168" height="30" rx="6" fill="#b85c00" opacity="0.12"/>
+<text x="558" y="84" text-anchor="start" font-family="Source Serif 4, Georgia, serif" font-size="11.5" fill="#b85c00" font-weight="600">IIS</text>
+<text x="558" y="114" text-anchor="start" font-family="JetBrains Mono, monospace" font-size="8.6" fill="#1a1714">HTTP.sys (kernel)</text>
+<text x="558" y="129" text-anchor="start" font-family="JetBrains Mono, monospace" font-size="8.6" fill="#1a1714">├ request queue</text>
+<text x="558" y="144" text-anchor="start" font-family="JetBrains Mono, monospace" font-size="8.6" fill="#1a1714">│   per app pool</text>
+<text x="558" y="159" text-anchor="start" font-family="JetBrains Mono, monospace" font-size="8.6" fill="#1a1714">WAS / W3SVC</text>
+<text x="558" y="174" text-anchor="start" font-family="JetBrains Mono, monospace" font-size="8.6" fill="#1a1714">└ w3wp.exe per pool</text>
+<text x="558" y="189" text-anchor="start" font-family="JetBrains Mono, monospace" font-size="8.6" fill="#1a1714">   ├ ASP.NET (CLR)</text>
+<text x="558" y="204" text-anchor="start" font-family="JetBrains Mono, monospace" font-size="8.6" fill="#1a1714">   └ default recycle: 29 h</text>
+<line x1="558" y1="225" x2="706" y2="225" stroke="#d8cfc2"/>
+<text x="558" y="245" text-anchor="start" font-family="JetBrains Mono, monospace" font-size="8.8" fill="#5a534a">Windows only</text>
+<text x="558" y="260" text-anchor="start" font-family="JetBrains Mono, monospace" font-size="8.8" fill="#5a534a">kernel-mode caching</text>
+<text x="558" y="275" text-anchor="start" font-family="JetBrains Mono, monospace" font-size="8.8" fill="#5a534a">app pool isolation</text>
+<text x="558" y="290" text-anchor="start" font-family="JetBrains Mono, monospace" font-size="8.8" fill="#b85c00" font-weight="600">→ .NET Framework home</text>
+<rect x="724" y="64" width="168" height="282" rx="6" fill="#ffffff" stroke="#d8cfc2" stroke-width="1"/>
+<rect x="724" y="64" width="168" height="30" rx="6" fill="#2d6a4f" opacity="0.12"/>
+<text x="734" y="84" text-anchor="start" font-family="Source Serif 4, Georgia, serif" font-size="11.5" fill="#2d6a4f" font-weight="600">Kestrel</text>
+<text x="734" y="114" text-anchor="start" font-family="JetBrains Mono, monospace" font-size="8.6" fill="#1a1714">your .NET process</text>
+<text x="734" y="129" text-anchor="start" font-family="JetBrains Mono, monospace" font-size="8.6" fill="#1a1714">├ socket transport</text>
+<text x="734" y="144" text-anchor="start" font-family="JetBrains Mono, monospace" font-size="8.6" fill="#1a1714">├ thread pool +</text>
+<text x="734" y="159" text-anchor="start" font-family="JetBrains Mono, monospace" font-size="8.6" fill="#1a1714">│   async/await</text>
+<text x="734" y="174" text-anchor="start" font-family="JetBrains Mono, monospace" font-size="8.6" fill="#1a1714">└ your middleware</text>
+<text x="734" y="189" text-anchor="start" font-family="JetBrains Mono, monospace" font-size="8.6" fill="#1a1714"></text>
+<text x="734" y="204" text-anchor="start" font-family="JetBrains Mono, monospace" font-size="8.6" fill="#1a1714">alone · behind a proxy</text>
+<text x="734" y="219" text-anchor="start" font-family="JetBrains Mono, monospace" font-size="8.6" fill="#1a1714">or out-of-process via IIS</text>
+<line x1="734" y1="240" x2="882" y2="240" stroke="#d8cfc2"/>
+<text x="734" y="260" text-anchor="start" font-family="JetBrains Mono, monospace" font-size="8.8" fill="#5a534a">app = server</text>
+<text x="734" y="275" text-anchor="start" font-family="JetBrains Mono, monospace" font-size="8.8" fill="#5a534a">fastest for dynamic</text>
+<text x="734" y="290" text-anchor="start" font-family="JetBrains Mono, monospace" font-size="8.8" fill="#5a534a">no static/TLS mgmt</text>
+<text x="734" y="305" text-anchor="start" font-family="JetBrains Mono, monospace" font-size="8.8" fill="#2d6a4f" font-weight="600">→ put a proxy in front</text>
+<text x="20" y="366" text-anchor="start" font-family="Source Serif 4, Georgia, serif" font-size="9.5" fill="#5a534a" font-style="italic">LiteSpeed Enterprise uses the same event-driven model as OpenLiteSpeed, but reads Apache&#x27;s httpd.conf and .htaccess.</text>
+</svg>
