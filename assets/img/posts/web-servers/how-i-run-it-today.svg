@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 400" width="900" height="400" role="img" aria-label="Three setups. Personal OCI vinhedo VMs with 1 vCPU and 1 GB: internet traffic on 443 hits NGINX, which terminates TLS and proxies to Kestrel on localhost. Shared hosting osasco: LiteSpeed Enterprise acting as Apache, reading .htaccess, serving HTTP/2 and HTTP/3 to PHP 8.3. At work: Azure Container Apps, where the platform&#x27;s Envoy edge proxy terminates TLS and forwards to Kestrel in a Docker container.">
+<defs>
+<marker id="a-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5a534a"/></marker>
+<marker id="a-green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2d6a4f"/></marker>
+<marker id="a-orange" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b85c00"/></marker>
+<marker id="a-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9b2c2c"/></marker>
+</defs>
+<rect width="900" height="400" fill="#f5f0e8"/>
+<text x="20" y="26" text-anchor="start" font-family="Source Serif 4, Georgia, serif" font-size="15" fill="#1a1714" font-weight="600">How I run it today — three environments, three front doors</text>
+<text x="20" y="44" text-anchor="start" font-family="JetBrains Mono, monospace" font-size="9.5" fill="#5a534a">something battle-tested terminates TLS; the application server only ever speaks plain HTTP on a private interface</text>
+<rect x="20" y="64" width="276" height="300" rx="8" fill="#ffffff" stroke="#d8cfc2"/>
+<text x="34" y="86" text-anchor="start" font-family="Source Serif 4, Georgia, serif" font-size="12.5" fill="#1a1714" font-weight="600">OCI · vinhedo VMs</text>
+<text x="34" y="102" text-anchor="start" font-family="JetBrains Mono, monospace" font-size="8.8" fill="#8a8078">1 vCPU · 1 GB · Ubuntu 24.04</text>
+<rect x="68" y="116" width="180" height="34" rx="6" fill="#f2ede6" stroke="#d8cfc2" stroke-width="1"/>
+<text x="158" y="137" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="9.5" fill="#5a534a">Internet · HTTPS</text>
+<path d="M158,150 L158,174" fill="none" stroke="#2d6a4f" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#a-green)"/>
+<rect x="40" y="178" width="236" height="58" rx="6" fill="#e8f5ee" stroke="#2d6a4f" stroke-width="1"/>
+<text x="52" y="198" text-anchor="start" font-family="Source Serif 4, Georgia, serif" font-size="12" fill="#2d6a4f" font-weight="600">NGINX</text>
+<text x="52" y="215" text-anchor="start" font-family="JetBrains Mono, monospace" font-size="9" fill="#5a534a">TLS · :443 · rate limits</text>
+<path d="M158,236 L158,258" fill="none" stroke="#b85c00" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#a-orange)"/>
+<rect x="40" y="262" width="236" height="58" rx="6" fill="#fbf1e6" stroke="#b85c00" stroke-width="1"/>
+<text x="52" y="282" text-anchor="start" font-family="Source Serif 4, Georgia, serif" font-size="12" fill="#b85c00" font-weight="600">Kestrel</text>
+<text x="52" y="299" text-anchor="start" font-family="JetBrains Mono, monospace" font-size="9" fill="#5a534a">127.0.0.1:5xxx · .NET 10</text>
+<text x="158" y="354" text-anchor="middle" font-family="Source Serif 4, Georgia, serif" font-size="9.5" fill="#5a534a" font-style="italic">I own every layer</text>
+<rect x="310" y="64" width="276" height="300" rx="8" fill="#ffffff" stroke="#d8cfc2"/>
+<text x="324" y="86" text-anchor="start" font-family="Source Serif 4, Georgia, serif" font-size="12.5" fill="#1a1714" font-weight="600">Shared hosting · osasco</text>
+<text x="324" y="102" text-anchor="start" font-family="JetBrains Mono, monospace" font-size="8.8" fill="#8a8078">cPanel · CloudLinux · Nuvem Hospedagem</text>
+<rect x="358" y="116" width="180" height="34" rx="6" fill="#f2ede6" stroke="#d8cfc2" stroke-width="1"/>
+<text x="448" y="137" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="9.5" fill="#5a534a">Internet · HTTPS</text>
+<path d="M448,150 L448,174" fill="none" stroke="#2d6a4f" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#a-green)"/>
+<rect x="330" y="178" width="236" height="58" rx="6" fill="#e8f5ee" stroke="#2d6a4f" stroke-width="1"/>
+<text x="342" y="198" text-anchor="start" font-family="Source Serif 4, Georgia, serif" font-size="12" fill="#2d6a4f" font-weight="600">LiteSpeed Enterprise</text>
+<text x="342" y="215" text-anchor="start" font-family="JetBrains Mono, monospace" font-size="9" fill="#5a534a">Apache drop-in · reads .htaccess · h2 + h3</text>
+<path d="M448,236 L448,258" fill="none" stroke="#b85c00" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#a-orange)"/>
+<rect x="330" y="262" width="236" height="58" rx="6" fill="#fbf1e6" stroke="#b85c00" stroke-width="1"/>
+<text x="342" y="282" text-anchor="start" font-family="Source Serif 4, Georgia, serif" font-size="12" fill="#b85c00" font-weight="600">PHP 8.3</text>
+<text x="342" y="299" text-anchor="start" font-family="JetBrains Mono, monospace" font-size="9" fill="#5a534a">legacy APIs, bot playground, docs</text>
+<text x="448" y="354" text-anchor="middle" font-family="Source Serif 4, Georgia, serif" font-size="9.5" fill="#5a534a" font-style="italic">the host owns the web server</text>
+<rect x="600" y="64" width="276" height="300" rx="8" fill="#ffffff" stroke="#d8cfc2"/>
+<text x="614" y="86" text-anchor="start" font-family="Source Serif 4, Georgia, serif" font-size="12.5" fill="#1a1714" font-weight="600">Work · Azure Container Apps</text>
+<text x="614" y="102" text-anchor="start" font-family="JetBrains Mono, monospace" font-size="8.8" fill="#8a8078">Docker image · managed environment</text>
+<rect x="648" y="116" width="180" height="34" rx="6" fill="#f2ede6" stroke="#d8cfc2" stroke-width="1"/>
+<text x="738" y="137" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="9.5" fill="#5a534a">Internet · HTTPS</text>
+<path d="M738,150 L738,174" fill="none" stroke="#2d6a4f" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#a-green)"/>
+<rect x="620" y="178" width="236" height="58" rx="6" fill="#e8f5ee" stroke="#2d6a4f" stroke-width="1"/>
+<text x="632" y="198" text-anchor="start" font-family="Source Serif 4, Georgia, serif" font-size="12" fill="#2d6a4f" font-weight="600">Envoy (platform ingress)</text>
+<text x="632" y="215" text-anchor="start" font-family="JetBrains Mono, monospace" font-size="9" fill="#5a534a">edge proxy · TLS termination</text>
+<path d="M738,236 L738,258" fill="none" stroke="#b85c00" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#a-orange)"/>
+<rect x="620" y="262" width="236" height="58" rx="6" fill="#fbf1e6" stroke="#b85c00" stroke-width="1"/>
+<text x="632" y="282" text-anchor="start" font-family="Source Serif 4, Georgia, serif" font-size="12" fill="#b85c00" font-weight="600">Kestrel</text>
+<text x="632" y="299" text-anchor="start" font-family="JetBrains Mono, monospace" font-size="9" fill="#5a534a">in the container · .NET</text>
+<text x="738" y="354" text-anchor="middle" font-family="Source Serif 4, Georgia, serif" font-size="9.5" fill="#5a534a" font-style="italic">the platform owns the proxy</text>
+</svg>
